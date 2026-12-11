@@ -1,0 +1,40 @@
+{
+  "_readme": "Copy this file to config.json and edit it. Every key is explained in README.md.",
+
+  "min_monthly_stipend": 25000,
+  "usd_to_inr": 85,
+  "country": "India",
+  "exclude_locations": "United States|USA|, CA\\b|, NY\\b|London|Singapore|Dubai|Canada|Germany|Australia|Buenos Aires",
+
+  "role_fit": {
+    "AI/ML": "\\bAI\\b|A\\.I\\.|\\bML\\b|machine learning|deep learning|data scien|\\bLLM|GenAI|gen ai|generative|\\bNLP\\b|computer vision|agentic|applied scien|research (intern|engineer)|data analy|analytics|forward deploy|prompt|evals?\\b",
+    "Software": "software|SDE|developer|backend|back-end|frontend|full.?stack|engineer|python|devops|SRE"
+  },
+  "role_exclude": "sales|marketing|content|design(er)?\\b|\\bHR\\b|talent|human resource|recruit|business dev|account|legal|video|graphic|social media|annotat|transcri|teach|instructor|mentor|tutor|trainer|subject matter|market research|telecaller|counsel|mechanical|civil|electrical|chemical|audit|tax|compliance|supply chain|procure|operations|customer|hospitality|front office",
+
+  "applied_companies": [],
+  "watch_companies": [],
+  "extra_ats_boards": [],
+  "extra_sources": [],
+
+  "linkedin_days": 7,
+  "linkedin_depth": 50,
+  "linkedin_geo_id": "102713980",
+  "linkedin_keywords": [
+    "AI intern", "machine learning intern", "data science intern", "GenAI intern", "LLM intern",
+    "software engineer intern", "python developer intern", "backend intern", "data analyst intern",
+    "AI engineer intern", "AI/ML intern", "NLP intern", "computer vision intern", "AI research intern",
+    "agentic AI intern", "applied AI intern", "ML engineer intern", "generative AI intern",
+    "forward deployed engineer intern", "AI developer intern"
+  ],
+  "clera_queries": ["intern", "AI intern", "machine learning intern", "data science intern", "software engineer intern", "GenAI"],
+  "clera_max_per_query": 300,
+  "unstop_queries": ["machine learning", "artificial intelligence", "data science", "software engineer", "software developer",
+                     "generative ai", "python", "full stack", "data analyst", "LLM", "backend"],
+  "unstop_pages": 10,
+  "yc_pages": ["location/india", "role/software-engineer/india", "role/internship"],
+  "astra_start_id": 3900,
+  "astra_scan_back": 300,
+  "crawl_bangalore_map": true,
+  "unlisted_cap": 150
+}

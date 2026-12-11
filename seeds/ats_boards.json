@@ -1,0 +1,417 @@
+[
+ {
+  "ats": "ashby",
+  "slug": "SigNoz",
+  "company": "SigNoz"
+ },
+ {
+  "ats": "ashby",
+  "slug": "airbound",
+  "company": "Airbound"
+ },
+ {
+  "ats": "ashby",
+  "slug": "bolna",
+  "company": "Bolna"
+ },
+ {
+  "ats": "ashby",
+  "slug": "composio",
+  "company": "Composio"
+ },
+ {
+  "ats": "ashby",
+  "slug": "interview-kickstart",
+  "company": "Interview Kickstart"
+ },
+ {
+  "ats": "ashby",
+  "slug": "kaigentic",
+  "company": "kAIgentic"
+ },
+ {
+  "ats": "ashby",
+  "slug": "metaforms",
+  "company": "Metaforms AI"
+ },
+ {
+  "ats": "ashby",
+  "slug": "nanonets",
+  "company": "Nanonets"
+ },
+ {
+  "ats": "ashby",
+  "slug": "parspec",
+  "company": "Parspec"
+ },
+ {
+  "ats": "ashby",
+  "slug": "sarvam",
+  "company": "Sarvam AI"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "glance",
+  "company": "Glance"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "groww",
+  "company": "Groww"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "razorpaysoftwareprivatelimited",
+  "company": "Razorpay"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "sahajsoftware",
+  "company": "Sahaj Software"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "zenoti",
+  "company": "Zenoti"
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "zinier",
+  "company": "Zinier"
+ },
+ {
+  "ats": "keka",
+  "slug": "atirobotics",
+  "company": "Ati Motors"
+ },
+ {
+  "ats": "keka",
+  "slug": "awiros",
+  "company": "Awiros"
+ },
+ {
+  "ats": "keka",
+  "slug": "beyondodds",
+  "company": "Emversity"
+ },
+ {
+  "ats": "keka",
+  "slug": "bimakavach",
+  "company": "BimaKavach"
+ },
+ {
+  "ats": "keka",
+  "slug": "blitznow",
+  "company": "Blitz"
+ },
+ {
+  "ats": "keka",
+  "slug": "bolt",
+  "company": "Bolt.Earth"
+ },
+ {
+  "ats": "keka",
+  "slug": "cdn",
+  "company": "Supertails"
+ },
+ {
+  "ats": "keka",
+  "slug": "clickpost",
+  "company": "ClickPost"
+ },
+ {
+  "ats": "keka",
+  "slug": "cnhenterprises",
+  "company": "Connect and Heal"
+ },
+ {
+  "ats": "keka",
+  "slug": "cropinhrms",
+  "company": "Cropin"
+ },
+ {
+  "ats": "keka",
+  "slug": "ctruh",
+  "company": "Ctruh"
+ },
+ {
+  "ats": "keka",
+  "slug": "entropik",
+  "company": "Entropik"
+ },
+ {
+  "ats": "keka",
+  "slug": "exploringinfinities",
+  "company": "Bhanzu"
+ },
+ {
+  "ats": "keka",
+  "slug": "exponentenergy",
+  "company": "Exponent Energy"
+ },
+ {
+  "ats": "keka",
+  "slug": "gameberry",
+  "company": "Gameberry Labs"
+ },
+ {
+  "ats": "keka",
+  "slug": "godesi",
+  "company": "GoDesi"
+ },
+ {
+  "ats": "keka",
+  "slug": "gostops",
+  "company": "goSTOPS"
+ },
+ {
+  "ats": "keka",
+  "slug": "hr",
+  "company": "Keka"
+ },
+ {
+  "ats": "keka",
+  "slug": "inito",
+  "company": "Inito"
+ },
+ {
+  "ats": "keka",
+  "slug": "jodo",
+  "company": "Jodo"
+ },
+ {
+  "ats": "keka",
+  "slug": "jupiter",
+  "company": "Jupiter"
+ },
+ {
+  "ats": "keka",
+  "slug": "kapturecrm",
+  "company": "Kapture CX"
+ },
+ {
+  "ats": "keka",
+  "slug": "kitemaps",
+  "company": "Redwing Labs"
+ },
+ {
+  "ats": "keka",
+  "slug": "loop",
+  "company": "Loop Health"
+ },
+ {
+  "ats": "keka",
+  "slug": "mensa",
+  "company": "Mensa Brands"
+ },
+ {
+  "ats": "keka",
+  "slug": "nuclei",
+  "company": "Nuclei"
+ },
+ {
+  "ats": "keka",
+  "slug": "nurix",
+  "company": "Nurix AI"
+ },
+ {
+  "ats": "keka",
+  "slug": "openfinancial",
+  "company": "Open Financial"
+ },
+ {
+  "ats": "keka",
+  "slug": "petfully",
+  "company": "Supertails"
+ },
+ {
+  "ats": "keka",
+  "slug": "primetrace",
+  "company": "Primetrace"
+ },
+ {
+  "ats": "keka",
+  "slug": "revspottechnologiesprivatelimited",
+  "company": "Revspot"
+ },
+ {
+  "ats": "keka",
+  "slug": "rigi",
+  "company": "Rigi"
+ },
+ {
+  "ats": "keka",
+  "slug": "rocketium",
+  "company": "Rocketium"
+ },
+ {
+  "ats": "keka",
+  "slug": "satsure",
+  "company": "SatSure"
+ },
+ {
+  "ats": "keka",
+  "slug": "shipthis",
+  "company": "Shipthis"
+ },
+ {
+  "ats": "keka",
+  "slug": "shopos",
+  "company": "ShopOS"
+ },
+ {
+  "ats": "keka",
+  "slug": "signzy",
+  "company": "Signzy"
+ },
+ {
+  "ats": "keka",
+  "slug": "skit",
+  "company": "Skit.ai"
+ },
+ {
+  "ats": "keka",
+  "slug": "teachmint",
+  "company": "Teachmint"
+ },
+ {
+  "ats": "keka",
+  "slug": "testsigma",
+  "company": "Testsigma"
+ },
+ {
+  "ats": "keka",
+  "slug": "turno",
+  "company": "Turno"
+ },
+ {
+  "ats": "keka",
+  "slug": "uravulabs",
+  "company": "Uravu Labs"
+ },
+ {
+  "ats": "keka",
+  "slug": "valorem",
+  "company": "FloBiz"
+ },
+ {
+  "ats": "keka",
+  "slug": "vecmocon",
+  "company": "Vecmocon"
+ },
+ {
+  "ats": "keka",
+  "slug": "vyaparapp",
+  "company": "Vyapar"
+ },
+ {
+  "ats": "keka",
+  "slug": "zluri",
+  "company": "Zluri"
+ },
+ {
+  "ats": "lever",
+  "slug": "Sprinto",
+  "company": "Sprinto"
+ },
+ {
+  "ats": "lever",
+  "slug": "acceldata",
+  "company": "Acceldata"
+ },
+ {
+  "ats": "lever",
+  "slug": "cdn-cgi",
+  "company": "Pocket FM"
+ },
+ {
+  "ats": "lever",
+  "slug": "cred",
+  "company": "CRED"
+ },
+ {
+  "ats": "lever",
+  "slug": "dozee",
+  "company": "Dozee"
+ },
+ {
+  "ats": "lever",
+  "slug": "epifi",
+  "company": "Fi Money"
+ },
+ {
+  "ats": "lever",
+  "slug": "gushwork",
+  "company": "Gushwork"
+ },
+ {
+  "ats": "lever",
+  "slug": "gushwork.",
+  "company": "Gushwork"
+ },
+ {
+  "ats": "lever",
+  "slug": "hevodata",
+  "company": "Hevo Data"
+ },
+ {
+  "ats": "lever",
+  "slug": "kenko",
+  "company": "Kenko"
+ },
+ {
+  "ats": "lever",
+  "slug": "pocketfm",
+  "company": "Pocket FM"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "AbhiBus",
+  "company": "Abhibus"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "BoschGroup",
+  "company": "Bosch Global Software Technologies"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "Freshworks",
+  "company": "Freshworks"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "WesternDigital",
+  "company": "Western Digital India"
+ },
+ {
+  "ats": "smartrecruiters",
+  "slug": "oneclick-ui",
+  "company": "Finmo"
+ },
+ {
+  "ats": "workable",
+  "slug": "agrevolution",
+  "company": "DeHaat"
+ },
+ {
+  "ats": "workable",
+  "slug": "bharatx",
+  "company": "BharatX"
+ },
+ {
+  "ats": "workable",
+  "slug": "j",
+  "company": "Mercari India"
+ },
+ {
+  "ats": "workable",
+  "slug": "lokal-app",
+  "company": "Lokal"
+ },
+ {
+  "ats": "workable",
+  "slug": "mercari-india",
+  "company": "Mercari India"
+ }
+]
