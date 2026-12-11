@@ -1,4 +1,4 @@
-# internship-radar
+# goated-gigs
 
 Find fresh, well-paid internships in India without opening 20 tabs.
 
@@ -30,8 +30,8 @@ No login is used for any of the automatic sources.
 ## Use it with Claude Code (recommended)
 
 ```bash
-git clone https://github.com/Peeyush237/internship-radar
-cd internship-radar
+git clone https://github.com/Peeyush237/goated-gigs
+cd goated-gigs
 claude
 ```
 
@@ -52,7 +52,7 @@ mkdir -p ~/.claude/skills && cp -r .claude/skills/internship-hunt ~/.claude/skil
 ```
 
 Now "find me internships" works in any Claude Code session. If the repo isn't on your
-machine, the skill clones it to `~/internship-radar` first.
+machine, the skill clones it to `~/goated-gigs` first.
 
 Other AI agents (Codex, Cursor, Gemini CLI…): point them at `AGENTS.md`.
 
@@ -92,6 +92,7 @@ python -m hunt.run --analyze-only           # re-filter the last pull after edit
 | `extra_ats_boards` | Careers boards to add, e.g. `{"ats": "lever", "slug": "acme", "company": "Acme"}`. |
 | `extra_sources` | Your own sources, for Claude to check by hand. |
 | `linkedin_keywords`, `linkedin_days` | LinkedIn search words, and how many days back. |
+| `linkedin_max_minutes` | Time limit for LinkedIn (default 20). It also stops if it gets blocked 3 times in a row. |
 | `unstop_queries`, `clera_queries`, `yc_pages` | Search words / pages for those sites. |
 | `astra_scan_back` | How many recent Astra listings to read (default 300). |
 | `crawl_bangalore_map` | Set `false` to skip the ~1,000-page Bangalore crawl. |

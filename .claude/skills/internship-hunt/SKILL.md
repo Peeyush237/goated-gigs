@@ -14,11 +14,11 @@ Talk to the user in plain, simple words. Keep updates short.
 
 ## 0. Find the repo
 
-You need the `internship-radar` repo. If the current folder has `hunt/run.py`, you are
-in it. If not, look for `~/internship-radar`. If it isn't there either, clone it:
+You need the `goated-gigs` repo. If the current folder has `hunt/run.py`, you are
+in it. If not, look for `~/goated-gigs`. If it isn't there either, clone it:
 
 ```bash
-git clone https://github.com/Peeyush237/internship-radar ~/internship-radar
+git clone https://github.com/Peeyush237/goated-gigs ~/goated-gigs
 ```
 
 Then install the one dependency: `pip install -r requirements.txt` (use a virtualenv if

@@ -19,6 +19,7 @@
 
   "linkedin_days": 7,
   "linkedin_depth": 50,
+  "linkedin_max_minutes": 20,
   "linkedin_geo_id": "102713980",
   "linkedin_keywords": [
     "AI intern", "machine learning intern", "data science intern", "GenAI intern", "LLM intern",
